@@ -51,10 +51,10 @@ Therefore we use 12 V, 0.5A adapter for DC motor.
 
 We are using NEMA 17 4.8 kg-cm Stepper motor:
 
-    Load current at max load = 2.5 A
+    Load current at max load = 2 A
 
     Factor of Safety = 1.2
 
-    2.5*1.2 = 3A
+    2*1.2 = 2.4A
 
-Therefore we use 5V, 3A adapter for NEMA 17 Stepper motor.
+Therefore we use 5V, 2.5A adapter for NEMA 17 Stepper motor.
