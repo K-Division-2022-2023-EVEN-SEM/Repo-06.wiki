@@ -1,18 +1,30 @@
 # Motor Sizing
 
+ Total Mass = m(motor)+m(cards)+m(Internal gear assembly)+m(other Components)
+
+   Force = μmg.
+
+   Torque = Force * Radius
+
+   T(max) = Torque * 1.5 (Factor of safety) .(N.m)
+
+   T(max)= T(max)*100/9.8 . (Kg.cm)
+
+   Speed of the Motor =
+
 # Adaptor Sizing
 
 **We are using 1 stepper motor and 1 DC motor for our project.**
 
-* For one DC geared motor load current = 300mA.
+For one DC geared motor load current = 300mA.
 
-* Factor of Safety = 1.2
+    Factor of Safety = 1.2
 
-* 300*1.2 = 360 mA
+    300*1.2 = 360 mA
 
-* Therefore we use 12 V, 0.5A adapter for DC motor.
+Therefore we use 12 V, 0.5A adapter for DC motor.
 
-**For Stepper motor: **
+**For Stepper motor:**
 
 * 
 
