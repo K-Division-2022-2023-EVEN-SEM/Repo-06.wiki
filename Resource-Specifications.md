@@ -2,7 +2,7 @@
 
  Total Mass = m(motor)+m(cards)+m(gear)+m(other Components)
 
-    Force = μmg.
+    Force = μmg
 
     Torque = Force * Radius
 
@@ -14,7 +14,7 @@ To calculate mass we need volume of the components
 
     Volume of gear = 3623.832 mm^3.
 
-**Calculation of mass =**
+**Calculation of mass :**
 
 1. Mass of the gear = density * volume = 4.4935 g
 
@@ -57,6 +57,8 @@ Torque = Fr = 0.1465 * (25*10^-2)m (distance which card needs to travel)
 = 0.37352 kg cm
 
 Tmax = 1.5 * T = **0.56028 kg cm**
+
+Therefore we use a 60 rpm 12V Grade A DC motor.
 
 # Adaptor Sizing
 
