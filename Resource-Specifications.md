@@ -1,6 +1,6 @@
 # Motor Sizing
 
- Total Mass = m(motor)+m(cards)+m(Internal gear assembly)+m(other Components)
+ Total Mass = m(motor)+m(cards)+m(gear)+m(other Components)
 
     Force = μmg.
 
@@ -14,20 +14,21 @@
 
 To calculate mass we need volume of the each components
 
-    Volume of internal gear assembly = mm^3.
-    Volume of other components = mm^3.
+    Volume of gear = 3623.832 mm^3.
 
 **Calculation of mass =**
 
-1. Mass of the internal gear assembly = density * volume =
+1. Mass of the gear = density * volume = 4.4935 g
 
-2. Mass of the other components = density * volume = 
+2. Mass of the other components = 200g (misc)
 
-3. Mass of the motors=0.1+0.2 kg = 0.3 kg.
+3. Mass of the motors= 50 g + 150 g = 200 g
 
-4. Mass of the cards = 0.1Kg.
+4. Mass of the cards = 130 g.
 
-    Total mass= 
+5. Mass of Arduino = 40g
+
+    Total mass= 574.5 g
 
     Force = μmg = 0.5 * m * 9.81 =
 
