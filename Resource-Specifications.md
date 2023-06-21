@@ -12,7 +12,7 @@
 
     Speed of the Motor =
 
-To calculate mass we need volume of the each components
+To calculate mass we need volume of the components
 
     Volume of gear = 3623.832 mm^3.
 
@@ -30,11 +30,23 @@ To calculate mass we need volume of the each components
 
     Total mass= 574.5 g
 
-    Force = μmg = 0.5 * m * 9.81 =
+    Force = μmg = 0.3824 * m * 9.81 = 2.15514 N
 
-    Torque = Fr =
+    Torque = Fr 
 
-    T(max) = Torque * 1.5 =
+    = 2.15514 * 1.4111 cm = 0.03041128 Nm 
+
+    = 0.31010876 kgcm
+
+    T(max) = Torque * 1.5 = **0.46516314 kg cm**
+
+Thus we select NEMA 17 1.6 kgcm Stepper motor.
+
+**For DC motor:**
+
+Mass of 1 card = 130/54 = 2.407 g
+
+Force F = μmg = 
 
 # Adaptor Sizing
 
@@ -50,12 +62,12 @@ Therefore we use 12 V, 0.5A adapter for DC motor.
 
 **For Stepper motor:**
 
-We are using NEMA 17 4.8 kg-cm Stepper motor:
+We are using NEMA 17 1.6 kg-cm Stepper motor:
 
-    Load current at max load = 2 A
+    Load current at max load = 1.4 A
 
     Factor of Safety = 1.2
 
-    2*1.2 = 2.4A
+    1.4*1.2 = 1.68 A
 
-Therefore we use 5V, 2.5A adapter for NEMA 17 Stepper motor.
+Therefore we use 5V, 2A adapter for NEMA 17 Stepper motor.
