@@ -8,9 +8,7 @@
 
     T(max) = Torque * 1.5 (Factor of safety) .(N.m)
 
-    T(max)= T(max)*100/9.8 . (Kg.cm)
-
-    Speed of the Motor =
+    T(max)= T(max)*100/9.8 (in Kg.cm)
 
 To calculate mass we need volume of the components
 
@@ -46,7 +44,17 @@ Thus we select NEMA 17 1.6 kgcm Stepper motor.
 
 Mass of 1 card = 130/54 = 2.407 g
 
-Force F = μmg = 
+Force F = μmg = 0.285*2.407*10^-3*9.81
+
+= 0.0067296 N
+
+Torque = Fr = 0.0067296 * (25*10^-2)m (distance which card needs to travel)
+
+= 0.00168240 Nm
+
+= 0.017155 kg cm
+
+Tmax = 1.5 * T = **0.0257325 kg cm**
 
 # Adaptor Sizing
 
