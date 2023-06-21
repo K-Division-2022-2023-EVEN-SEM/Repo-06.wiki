@@ -44,17 +44,19 @@ Thus we select NEMA 17 1.6 kgcm Stepper motor.
 
 Mass of 1 card = 130/54 = 2.407 g
 
-Force F = μmg = 0.285*2.407*10^-3*9.81
+Mass of DC motor = 150 g
 
-= 0.0067296 N
+Force F = μmg = 0.285*52.407*10^-3*9.81
 
-Torque = Fr = 0.0067296 * (25*10^-2)m (distance which card needs to travel)
+= 0.1465 N
 
-= 0.00168240 Nm
+Torque = Fr = 0.1465 * (25*10^-2)m (distance which card needs to travel)
 
-= 0.017155 kg cm
+= 0.03663 Nm
 
-Tmax = 1.5 * T = **0.0257325 kg cm**
+= 0.37352 kg cm
+
+Tmax = 1.5 * T = **0.56028 kg cm**
 
 # Adaptor Sizing
 
